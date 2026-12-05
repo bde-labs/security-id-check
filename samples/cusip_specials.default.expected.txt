@@ -1,0 +1,3 @@
+s1 cusip error: expected 9-char CUSIP ([0-9A-HJ-NP-Z]{8}[0-9], no I/O) vs found '99A12B*46'
+s2 cusip error: expected 9-char CUSIP ([0-9A-HJ-NP-Z]{8}[0-9], no I/O) vs found '99A12B@45'
+s3 cusip error: expected 9-char CUSIP ([0-9A-HJ-NP-Z]{8}[0-9], no I/O) vs found '99A12B#44'

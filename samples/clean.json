@@ -1,0 +1,55 @@
+[
+  {
+    "row_id": "r1",
+    "isin": "US0231351067",
+    "cusip": "023135106",
+    "embeds": "cusip"
+  },
+  {
+    "row_id": "r2",
+    "isin": "US0378331005",
+    "cusip": "037833100",
+    "embeds": "cusip"
+  },
+  {
+    "row_id": "r3",
+    "cusip": "037833AL4",
+    "figi": "BBG000BLNQ16"
+  },
+  {
+    "row_id": "r4",
+    "isin": "US99A12B3421",
+    "cusip": "99A12B342",
+    "figi": "NRG92C84SB39",
+    "embeds": "cusip"
+  },
+  {
+    "row_id": "r5",
+    "isin": "GB00C2F3M551",
+    "sedol": "C2F3M55",
+    "embeds": "sedol"
+  },
+  {
+    "row_id": "r6",
+    "isin": "GB00B1F3M596",
+    "sedol": "B1F3M59",
+    "embeds": "sedol"
+  },
+  {
+    "row_id": "r7",
+    "sedol": "B123456"
+  },
+  {
+    "row_id": "r8",
+    "sedol": "BLF3M59"
+  },
+  {
+    "row_id": "r9",
+    "sedol": "0987653"
+  },
+  {
+    "row_id": "r10",
+    "isin": "US99BA123413",
+    "embeds": "none"
+  }
+]

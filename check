@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -p 'test_*.py' -v
+python3 -B - <<'PY'
+from pathlib import Path
+import subprocess
+
+cases = [
+    ([], 'clean.json', 'clean.expected.txt', 0),
+    ([], 'errors.json', 'errors.expected.txt', 1),
+    ([], 'figi_modes.csv', 'figi_modes.report.expected.txt', 0),
+    (['--figi-prefixes', 'five'], 'figi_modes.csv', 'figi_modes.five.expected.txt', 0),
+    (['--figi-prefixes', 'seven'], 'figi_modes.csv', 'figi_modes.seven.expected.txt', 1),
+    ([], 'inferred_warns.csv', 'inferred_warns.expected.txt', 0),
+    ([], 'cusip_specials.json', 'cusip_specials.default.expected.txt', 1),
+    (['--cusip-specials'], 'cusip_specials.json', 'cusip_specials.enabled.expected.txt', 0),
+    ([], 'invalid_schema.json', 'invalid_schema.stderr.expected.txt', 2),
+]
+for flags, source, expected_file, code in cases:
+    result = subprocess.run(['python3', '-B', '-m', 'security_id_check', *flags, str(Path('samples') / source)], capture_output=True, text=True)
+    expected = (Path('samples') / expected_file).read_text(encoding='utf-8')
+    assert result.returncode == code, (source, flags, result.returncode, result.stderr)
+    assert result.stdout == ('' if code == 2 else expected), (source, flags, result.stdout)
+    assert result.stderr == (expected if code == 2 else ''), (source, flags, result.stderr)
+artifacts = [p for p in Path('.').rglob('*') if p.name == '__pycache__' and p.is_dir() or p.is_file() and p.suffix == '.pyc']
+assert not artifacts, artifacts
+PY
