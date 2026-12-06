@@ -1,0 +1,5 @@
+r6 sedol info: 1/B/L/V indistinguishable vs found at position(s) 1,2
+r7 sedol info: 1/B/L/V indistinguishable vs found at position(s) 1,2
+r8 sedol info: 1/B/L/V indistinguishable vs found at position(s) 1,2
+r9 sedol info: expected modern consonant-led SEDOL vs found legacy numeric 0987653
+r10 isin-blind-spot info: adjacent letter swap uncaught by ISIN check digit vs found pair(s) 5-6

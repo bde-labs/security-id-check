@@ -1,0 +1,16 @@
+e1 isin error: expected check digit 5 vs found 4
+e2 isin error: expected known ISO 3166-1/ANNA prefix vs found ZZ
+e3 isin error: expected 12-char ISIN ([A-Z]{2}[A-Z0-9]{9}[0-9]) vs found 'us0231351067'
+e4 cusip error: expected check digit 0 vs found 1
+e5 cusip error: expected 9-char CUSIP ([0-9A-HJ-NP-Z]{8}[0-9], no I/O) vs found '037833I00'
+e6 figi error: expected allowed FIGI prefix (not BS/BM/GG/GB/VG) vs found BS
+e7 figi error: expected check digit 6 vs found 7
+e8 sedol error: expected check digit 7 vs found 6
+e9 sedol error: expected 7-char SEDOL (consonant-led or 7-digit legacy) vs found 'A1F3M59'
+e10 embed-cusip error: expected embedded CUSIP check digit 2 vs found 1 in 99BA12341
+e10 isin-blind-spot info: adjacent letter swap uncaught by ISIN check digit vs found pair(s) 5-6
+e11 embed-cusip error: expected embedded CUSIP 037833100 vs found 023135106
+e12 embed-sedol error: expected embedded SEDOL check digit 7 vs found 6 in B1H54P6
+e13 sedol info: 1/B/L/V indistinguishable vs found at position(s) 1,2
+e13 embed-sedol error: expected embedded SEDOL prefix 00 vs found 11 in 11B1F3M59
+e13 embed-sedol error: expected embedded SEDOL 00B1F3M59 vs found 11B1F3M59

@@ -1,0 +1,5 @@
+w1 embed-cusip warn: expected embedded CUSIP check digit 2 vs found 1 in 99BA12341
+w1 isin-blind-spot info: adjacent letter swap uncaught by ISIN check digit vs found pair(s) 5-6
+w2 sedol info: 1/B/L/V indistinguishable vs found at position(s) 1,2
+w2 embed-sedol warn: expected embedded SEDOL prefix 00 vs found 11 in 11B1F3M59
+w2 embed-sedol warn: expected embedded SEDOL 00B1F3M59 vs found 11B1F3M59

@@ -1,0 +1,3 @@
+s1 cusip info: values 36/37/38 not verified against X9.6 vs found 99A12B*46
+s2 cusip info: values 36/37/38 not verified against X9.6 vs found 99A12B@45
+s3 cusip info: values 36/37/38 not verified against X9.6 vs found 99A12B#44

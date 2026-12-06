@@ -1,0 +1,2 @@
+f2 figi error: expected allowed FIGI prefix under seven-prefix list vs found GH
+f3 figi error: expected allowed FIGI prefix under seven-prefix list vs found KY
